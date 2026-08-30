@@ -1,3 +1,5 @@
+
+
 # Antigravity Auth
 
 A robust Python client for **Antigravity authentication**, enabling access to internal Google Gemini and Anthropic Claude models via the internal Cloud Code API. 
@@ -15,7 +17,7 @@ This library is a faithful Python port of the TypeScript [opencode-antigravity-a
 
 ## 📦 Installation
 
-Requires Python 3.8+.
+Requires Python 3.10+.
 
 ```bash
 # Clone the repository
